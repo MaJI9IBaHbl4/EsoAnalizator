@@ -6,8 +6,8 @@
     "n": "Del sutrikimu atjungtu klientu skaicius",
     "p": "Del planiniu darbu atjungtu klientu skaicius"
   },
-  "generated_at": "2026-12-13T22:41:17Z",
-  "total_rows": 23983,
+  "generated_at": "2026-12-13T22:53:05Z",
+  "total_rows": 23985,
   "months": [
     {
       "file": "2026-08.csv",
@@ -35,9 +35,9 @@
     },
     {
       "file": "2026-12.csv",
-      "rows": 2881,
+      "rows": 2883,
       "first": "2026-12-01T00:08:06Z",
-      "last": "2026-12-13T22:41:17Z"
+      "last": "2026-12-13T22:53:05Z"
     }
   ]
 }
